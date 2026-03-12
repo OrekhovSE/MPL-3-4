@@ -1,0 +1,44 @@
+# Runtime-unnecessary documentation
+*.md
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+ENV/
+.conda/
+*.egg-info/
+pip-wheel-metadata/
+
+# Local env files (keep template)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Logs and temporary files
+*.log
+*.pid
+tmp/
+temp/
+logs/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Big/generated data not required for app startup
+Lab4/data/raw/
+
+# Keep runtime dataset used by Lab1 app
+!Lab1/video_game_sales.csv
+
+# Repository metadata not needed for running apps
+.gitattributes
